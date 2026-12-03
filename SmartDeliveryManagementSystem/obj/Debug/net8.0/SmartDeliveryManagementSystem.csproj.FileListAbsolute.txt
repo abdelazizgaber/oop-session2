@@ -1,0 +1,14 @@
+C:\Users\Abdelaziz Gaber\Downloads\SmartDeliveryManagementSystem (4)\SmartDeliveryManagementSystem\bin\Debug\net8.0\SmartDeliveryManagementSystem.exe
+C:\Users\Abdelaziz Gaber\Downloads\SmartDeliveryManagementSystem (4)\SmartDeliveryManagementSystem\bin\Debug\net8.0\SmartDeliveryManagementSystem.deps.json
+C:\Users\Abdelaziz Gaber\Downloads\SmartDeliveryManagementSystem (4)\SmartDeliveryManagementSystem\bin\Debug\net8.0\SmartDeliveryManagementSystem.runtimeconfig.json
+C:\Users\Abdelaziz Gaber\Downloads\SmartDeliveryManagementSystem (4)\SmartDeliveryManagementSystem\bin\Debug\net8.0\SmartDeliveryManagementSystem.dll
+C:\Users\Abdelaziz Gaber\Downloads\SmartDeliveryManagementSystem (4)\SmartDeliveryManagementSystem\bin\Debug\net8.0\SmartDeliveryManagementSystem.pdb
+C:\Users\Abdelaziz Gaber\Downloads\SmartDeliveryManagementSystem (4)\SmartDeliveryManagementSystem\obj\Debug\net8.0\SmartDeliveryManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abdelaziz Gaber\Downloads\SmartDeliveryManagementSystem (4)\SmartDeliveryManagementSystem\obj\Debug\net8.0\SmartDeliveryManagementSystem.AssemblyInfoInputs.cache
+C:\Users\Abdelaziz Gaber\Downloads\SmartDeliveryManagementSystem (4)\SmartDeliveryManagementSystem\obj\Debug\net8.0\SmartDeliveryManagementSystem.AssemblyInfo.cs
+C:\Users\Abdelaziz Gaber\Downloads\SmartDeliveryManagementSystem (4)\SmartDeliveryManagementSystem\obj\Debug\net8.0\SmartDeliveryManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Abdelaziz Gaber\Downloads\SmartDeliveryManagementSystem (4)\SmartDeliveryManagementSystem\obj\Debug\net8.0\SmartDeliveryManagementSystem.dll
+C:\Users\Abdelaziz Gaber\Downloads\SmartDeliveryManagementSystem (4)\SmartDeliveryManagementSystem\obj\Debug\net8.0\refint\SmartDeliveryManagementSystem.dll
+C:\Users\Abdelaziz Gaber\Downloads\SmartDeliveryManagementSystem (4)\SmartDeliveryManagementSystem\obj\Debug\net8.0\SmartDeliveryManagementSystem.pdb
+C:\Users\Abdelaziz Gaber\Downloads\SmartDeliveryManagementSystem (4)\SmartDeliveryManagementSystem\obj\Debug\net8.0\SmartDeliveryManagementSystem.genruntimeconfig.cache
+C:\Users\Abdelaziz Gaber\Downloads\SmartDeliveryManagementSystem (4)\SmartDeliveryManagementSystem\obj\Debug\net8.0\ref\SmartDeliveryManagementSystem.dll

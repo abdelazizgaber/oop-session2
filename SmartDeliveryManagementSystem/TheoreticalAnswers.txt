@@ -1,0 +1,19 @@
+C# OOP Assignment – OOP 02: Smart Delivery Management System
+
+Part 01: Theoretical Questions
+
+Question 1
+
+a) A class is a reference type, while a struct is a value type. When a struct variable is assigned to another variable, its value is copied, so changes to the copy do not affect the original. When a class variable is assigned to another variable, the reference is copied, so both variables refer to the same object. Changes made through either variable affect that same object.
+
+b) Classes are more suitable for large applications because they support inheritance and polymorphism, allow multiple variables to refer to the same object, and make complex systems easier to extend and maintain. Structs are generally more suitable for small value objects that should be copied independently.
+
+Question 2
+
+a) Shipment is the parent class.
+
+b) ExpressShipment is the child class.
+
+c) ExpressShipment inherits the TrackingCode property from Shipment in the code shown in the question.
+
+d) Inheritance allows a child class to reuse members implemented in its parent class. This reduces duplicated code and makes the application easier to maintain and update.
